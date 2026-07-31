@@ -96,16 +96,6 @@ I'm looking for a **Full-Time Data Analyst** opportunity where I can apply analy
 
 ---
 
-## 📊 GitHub Stats
-
-![Shashank's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shashank2227\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shashank2227\&layout=compact\&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=shashank2227\&theme=tokyonight)
-
----
-
 ### 💡 Favorite Quote
 
 > "Without data, you're just another person with an opinion." — W. Edwards Deming
