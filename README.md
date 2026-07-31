@@ -1,6 +1,6 @@
 # Hi there, I'm Shashank Sinha 👋
 
-### 📊 Aspiring Data Analyst | SQL | Python | Power BI | Tableau
+### 📊 Aspiring Data Analyst | SQL | Python | Power BI | Tableau | Excel 
 
 I'm a **BBA graduate** and an **aspiring Data Analyst** passionate about transforming raw data into meaningful insights. I enjoy solving business problems through data analysis, visualization, and storytelling. I'm currently building real-world analytics projects and continuously improving my skills to prepare for a full-time **Data Analyst** role.
 
